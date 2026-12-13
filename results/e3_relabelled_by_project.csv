@@ -1,0 +1,12 @@
+project,matched_nonflaky,flaky_in_flakeflagger
+hector,79,17
+logback,371,7
+wro4j,912,6
+undertow,153,5
+spring-boot,424,1
+assertj-core,4343,1
+commons-exec,36,1
+zxing,217,1
+handlebars.java,262,0
+ninja,203,0
+hbase,15,0

@@ -1,0 +1,5 @@
+class,precision,recall,f1,support
+implementation-dependent,0.9218,0.9353,0.9285,1562
+order-dependent,0.8524,0.8515,0.8520,909
+non-deterministic,0.7861,0.7880,0.7870,415
+non-idempotent-outcome,0.9240,0.8144,0.8658,194

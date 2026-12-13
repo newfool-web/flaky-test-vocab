@@ -1,0 +1,19 @@
+{
+  "matched_tests": 7153,
+  "pinto_nonflaky_matched": 7015,
+  "pinto_nonflaky_but_flakeflagger_flaky": 39,
+  "share_relabelled": 0.00555951532430506,
+  "relabelled_inside_pinto_balanced_sample": 2,
+  "pinto_flaky_matched": 138,
+  "pinto_flaky_but_flakeflagger_nonflaky": 73,
+  "model_predictions": {
+    "logistic_regression": {
+      "share_of_relabelled_tests_predicted_flaky": 0.3333333333333333,
+      "share_of_confirmed_stable_tests_predicted_flaky": 0.029243119266055047
+    },
+    "random_forest": {
+      "share_of_relabelled_tests_predicted_flaky": 0.02564102564102564,
+      "share_of_confirmed_stable_tests_predicted_flaky": 0.0022935779816513763
+    }
+  }
+}

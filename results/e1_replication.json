@@ -1,0 +1,376 @@
+{
+  "cv": [
+    {
+      "dataset": "pinto_balanced",
+      "model": "random_forest",
+      "precision": 0.9877914528992842,
+      "precision_sd": 0.008356366010493235,
+      "recall": 0.9186575481256332,
+      "recall_sd": 0.01903829410775232,
+      "f1": 0.9518584433366044,
+      "f1_sd": 0.011233336319077431,
+      "mcc": 0.9096397294628517,
+      "mcc_sd": 0.02017406810733586,
+      "roc_auc": 0.9893789984078737,
+      "roc_auc_sd": 0.0021877583590839355
+    },
+    {
+      "dataset": "pinto_balanced",
+      "model": "decision_tree",
+      "precision": 0.924972864348217,
+      "precision_sd": 0.01333954206268909,
+      "recall": 0.920096251266464,
+      "recall_sd": 0.019912965452031653,
+      "f1": 0.9223449572198831,
+      "f1_sd": 0.010798400819067409,
+      "mcc": 0.8455493296336757,
+      "mcc_sd": 0.020909539369191495,
+      "roc_auc": 0.9226038500506586,
+      "roc_auc_sd": 0.010380452210786487
+    },
+    {
+      "dataset": "pinto_balanced",
+      "model": "naive_bayes",
+      "precision": 0.9635654329720598,
+      "precision_sd": 0.01330434294633736,
+      "recall": 0.8487284701114488,
+      "recall_sd": 0.035291689124952653,
+      "f1": 0.9021568022267121,
+      "f1_sd": 0.022582430853332423,
+      "mcc": 0.8229052702209565,
+      "mcc_sd": 0.03665019408737623,
+      "roc_auc": 0.9536908199449993,
+      "roc_auc_sd": 0.01651147593284377
+    },
+    {
+      "dataset": "pinto_balanced",
+      "model": "svm",
+      "precision": 0.975275261638793,
+      "precision_sd": 0.012743738573396397,
+      "recall": 0.946469098277609,
+      "recall_sd": 0.019792981903908328,
+      "f1": 0.9604681126167991,
+      "f1_sd": 0.010078620989591981,
+      "mcc": 0.9229717413107859,
+      "mcc_sd": 0.019043252805946653,
+      "roc_auc": 0.9908737878129976,
+      "roc_auc_sd": 0.0034956918661601393
+    },
+    {
+      "dataset": "pinto_balanced",
+      "model": "knn",
+      "precision": 0.9436794708908,
+      "precision_sd": 0.01635496117950202,
+      "recall": 0.9500557244174266,
+      "recall_sd": 0.013585119710195576,
+      "f1": 0.946706796623318,
+      "f1_sd": 0.0090630063628008,
+      "mcc": 0.8933099915368627,
+      "mcc_sd": 0.01847441345882808,
+      "roc_auc": 0.9811945650600666,
+      "roc_auc_sd": 0.005471500003084554
+    },
+    {
+      "dataset": "pinto_balanced",
+      "model": "logistic_regression",
+      "precision": 0.9737654200116344,
+      "precision_sd": 0.014305312950177469,
+      "recall": 0.943627152988855,
+      "recall_sd": 0.01738127351576133,
+      "f1": 0.9583026788319586,
+      "f1_sd": 0.010385523010338625,
+      "mcc": 0.9186628147905337,
+      "mcc_sd": 0.020089772661022375,
+      "roc_auc": 0.9908077145751918,
+      "roc_auc_sd": 0.0035585685424136225
+    },
+    {
+      "dataset": "pinto_balanced",
+      "model": "project_only_baseline",
+      "precision": 1.0,
+      "precision_sd": 0.0,
+      "recall": 0.8166312056737588,
+      "recall_sd": 0.024881142549669583,
+      "f1": 0.8988557315910348,
+      "f1_sd": 0.014994864812712203,
+      "mcc": 0.8309118732133257,
+      "mcc_sd": 0.02130020768182505,
+      "roc_auc": 0.9444342162396874,
+      "roc_auc_sd": 0.008904860986352606
+    },
+    {
+      "dataset": "pinto_project_matched",
+      "model": "random_forest",
+      "precision": 0.942847474633852,
+      "precision_sd": 0.015491971920246615,
+      "recall": 0.973596757852077,
+      "recall_sd": 0.010146514010512878,
+      "f1": 0.957923634172165,
+      "f1_sd": 0.011260328051594493,
+      "mcc": 0.8810024713006669,
+      "mcc_sd": 0.03265300450436615,
+      "roc_auc": 0.9893542191688149,
+      "roc_auc_sd": 0.004807890732163766
+    },
+    {
+      "dataset": "pinto_project_matched",
+      "model": "decision_tree",
+      "precision": 0.9175876441793669,
+      "precision_sd": 0.020965231059852985,
+      "recall": 0.9336423505572442,
+      "recall_sd": 0.016667150918523083,
+      "f1": 0.9254397152867184,
+      "f1_sd": 0.016273797863457867,
+      "mcc": 0.7907209751481621,
+      "mcc_sd": 0.04682092693527175,
+      "roc_auc": 0.8924303524938122,
+      "roc_auc_sd": 0.02476265587998
+    },
+    {
+      "dataset": "pinto_project_matched",
+      "model": "naive_bayes",
+      "precision": 0.9521145429431972,
+      "precision_sd": 0.019147327667580306,
+      "recall": 0.880116514690983,
+      "recall_sd": 0.034944026254610024,
+      "f1": 0.9140871755596655,
+      "f1_sd": 0.017716759470939664,
+      "mcc": 0.7838437144635599,
+      "mcc_sd": 0.03705929986755009,
+      "roc_auc": 0.9551028837706642,
+      "roc_auc_sd": 0.011864102265290376
+    },
+    {
+      "dataset": "pinto_project_matched",
+      "model": "svm",
+      "precision": 0.956076924915366,
+      "precision_sd": 0.015577813744039737,
+      "recall": 0.969321175278622,
+      "recall_sd": 0.013955715572780176,
+      "f1": 0.9624741010028203,
+      "f1_sd": 0.0068284170295072125,
+      "mcc": 0.895565635723303,
+      "mcc_sd": 0.01971134624030155,
+      "roc_auc": 0.9882779680145692,
+      "roc_auc_sd": 0.004951695083634333
+    },
+    {
+      "dataset": "pinto_project_matched",
+      "model": "knn",
+      "precision": 0.9062087970264076,
+      "precision_sd": 0.029990688678706003,
+      "recall": 0.9607598784194528,
+      "recall_sd": 0.011642130965673812,
+      "f1": 0.9324079392319442,
+      "f1_sd": 0.017198676982265765,
+      "mcc": 0.8051341353164048,
+      "mcc_sd": 0.053020826083922105,
+      "roc_auc": 0.965131767967758,
+      "roc_auc_sd": 0.01390206402857199
+    },
+    {
+      "dataset": "pinto_project_matched",
+      "model": "logistic_regression",
+      "precision": 0.9495207708097789,
+      "precision_sd": 0.015030287559097771,
+      "recall": 0.9721783181357649,
+      "recall_sd": 0.013350386971579014,
+      "f1": 0.9605484460593742,
+      "f1_sd": 0.006508008187694691,
+      "mcc": 0.889459018798774,
+      "mcc_sd": 0.01904220695115709,
+      "roc_auc": 0.9885933063368089,
+      "roc_auc_sd": 0.00456450272179893
+    },
+    {
+      "dataset": "pinto_project_matched",
+      "model": "project_only_baseline",
+      "precision": 0.6414034951165688,
+      "precision_sd": 0.020644029589707458,
+      "recall": 0.8393363728470111,
+      "recall_sd": 0.10048240817906554,
+      "f1": 0.7233053602956073,
+      "f1_sd": 0.03013244784625192,
+      "mcc": -0.025626147594742733,
+      "mcc_sd": 0.0906237898686522,
+      "roc_auc": 0.6068117349114438,
+      "roc_auc_sd": 0.031653842445403965
+    }
+  ],
+  "holdout_random_forest_pinto_balanced": {
+    "precision": 0.9735849056603774,
+    "recall": 0.9214285714285714,
+    "f1": 0.9467889908256881,
+    "accuracy": 0.948306595365419,
+    "mcc": 0.8978880128718187,
+    "n": 561,
+    "n_flaky": 280,
+    "roc_auc": 0.9877796136248094
+  },
+  "pinto_words_rank": [
+    {
+      "token": "job",
+      "rank": 1,
+      "info_gain": 0.1636832622142284,
+      "direction": "flaky"
+    },
+    {
+      "token": "id",
+      "rank": 2,
+      "info_gain": 0.12758333685139644,
+      "direction": "flaky"
+    },
+    {
+      "token": "action",
+      "rank": 3,
+      "info_gain": 0.1159614875092107,
+      "direction": "flaky"
+    },
+    {
+      "token": "oozie",
+      "rank": 4,
+      "info_gain": 0.10398660372852153,
+      "direction": "flaky"
+    },
+    {
+      "token": "table",
+      "rank": 5,
+      "info_gain": 0.09908489657323066,
+      "direction": "flaky"
+    },
+    {
+      "token": "services",
+      "rank": 7,
+      "info_gain": 0.08819496146330028,
+      "direction": "flaky"
+    },
+    {
+      "token": "cluster",
+      "rank": 28,
+      "info_gain": 0.03530468061363498,
+      "direction": "flaky"
+    },
+    {
+      "token": "sleep",
+      "rank": 249,
+      "info_gain": 0.005273163370361017,
+      "direction": "flaky"
+    },
+    {
+      "token": "thread",
+      "rank": 1033,
+      "info_gain": 0.0011257531612209326,
+      "direction": "flaky"
+    }
+  ],
+  "top20_tokens_project_concentration": [
+    {
+      "token": "job",
+      "top_project": "oozie",
+      "share_in_top_project": 0.9695945945945946
+    },
+    {
+      "token": "id",
+      "top_project": "oozie",
+      "share_in_top_project": 0.6823529411764706
+    },
+    {
+      "token": "action",
+      "top_project": "oozie",
+      "share_in_top_project": 0.9145454545454546
+    },
+    {
+      "token": "oozie",
+      "top_project": "oozie",
+      "share_in_top_project": 1.0
+    },
+    {
+      "token": "table",
+      "top_project": "oozie",
+      "share_in_top_project": 0.7411764705882353
+    },
+    {
+      "token": "coord",
+      "top_project": "oozie",
+      "share_in_top_project": 1.0
+    },
+    {
+      "token": "services",
+      "top_project": "oozie",
+      "share_in_top_project": 0.9661458333333334
+    },
+    {
+      "token": "workflow",
+      "top_project": "oozie",
+      "share_in_top_project": 1.0
+    },
+    {
+      "token": "bean",
+      "top_project": "oozie",
+      "share_in_top_project": 0.9745762711864406
+    },
+    {
+      "token": "coordinator",
+      "top_project": "oozie",
+      "share_in_top_project": 0.9966887417218543
+    },
+    {
+      "token": "xml",
+      "top_project": "oozie",
+      "share_in_top_project": 0.9216216216216216
+    },
+    {
+      "token": "app",
+      "top_project": "oozie",
+      "share_in_top_project": 0.9003322259136213
+    },
+    {
+      "token": "executor",
+      "top_project": "oozie",
+      "share_in_top_project": 0.7362924281984334
+    },
+    {
+      "token": "wf",
+      "top_project": "oozie",
+      "share_in_top_project": 1.0
+    },
+    {
+      "token": "service",
+      "top_project": "oozie",
+      "share_in_top_project": 0.7721943048576214
+    },
+    {
+      "token": "status",
+      "top_project": "oozie",
+      "share_in_top_project": 0.7411764705882353
+    },
+    {
+      "token": "exception",
+      "top_project": "oozie",
+      "share_in_top_project": 0.3501446878875568
+    },
+    {
+      "token": "jpa",
+      "top_project": "oozie",
+      "share_in_top_project": 0.9952153110047847
+    },
+    {
+      "token": "record",
+      "top_project": "oozie",
+      "share_in_top_project": 0.8839285714285714
+    },
+    {
+      "token": "running",
+      "top_project": "oozie",
+      "share_in_top_project": 0.8828451882845189
+    }
+  ],
+  "dataset_profile": {
+    "pinto_balanced_projects_with_both_classes": 5,
+    "pinto_balanced_projects": 22,
+    "flaky_tests_in_projects_without_nonflaky": 1145,
+    "tests_listed_in_both_classes": 9,
+    "duplicate_code_rows": 29,
+    "duplicate_code_groups_with_conflicting_labels": 0
+  }
+}

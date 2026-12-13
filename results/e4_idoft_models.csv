@@ -1,0 +1,7 @@
+dataset,model,macro_f1,macro_f1_sd,weighted_f1,accuracy,cross_project_macro_f1,cross_project_accuracy
+idoft,logistic_regression,0.8530,0.0144,0.8787,0.8788,0.3158,0.5192
+idoft,svm,0.8495,0.0134,0.8769,0.8773,0.3059,0.5140
+idoft,random_forest,0.8507,0.0126,0.8759,0.8776,0.3375,0.5318
+idoft,complement_nb,0.7843,0.0168,0.8205,0.8186,0.3019,0.4981
+idoft,dummy_most_frequent,0.1682,0.0002,0.3413,0.5071,0.1787,0.5071
+idoft,dummy_stratified,0.2634,0.0158,0.3777,0.3763,0.2234,0.3519

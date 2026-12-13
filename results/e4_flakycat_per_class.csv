@@ -1,0 +1,8 @@
+class,precision,recall,f1,support
+Async wait,0.5732,0.7200,0.6383,125
+Test order dependency,0.7732,0.7282,0.7500,103
+Other,0.4390,0.3529,0.3913,51
+Unordered collections,0.7167,0.8431,0.7748,51
+Concurrency,0.4333,0.2708,0.3333,48
+Time,0.7429,0.6190,0.6753,42
+Network,0.4194,0.4194,0.4194,31

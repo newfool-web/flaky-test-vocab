@@ -1,0 +1,85 @@
+class,rank,token,weight
+Async wait,1,sleep,4.1292
+Async wait,2,thread,2.9145
+Async wait,3,service,2.0990
+Async wait,4,wait,2.0821
+Async wait,5,workflow,1.8602
+Async wait,6,transport,1.7543
+Async wait,7,url,1.7169
+Async wait,8,spy,1.7167
+Async wait,9,connection,1.5990
+Async wait,10,session,1.5754
+Async wait,11,message,1.5712
+Async wait,12,master,1.5613
+Concurrency,1,thread,4.1182
+Concurrency,2,pool,2.8455
+Concurrency,3,join,2.2353
+Concurrency,4,threads,2.1365
+Concurrency,5,function,2.0482
+Concurrency,6,future,1.8949
+Concurrency,7,journal,1.8618
+Concurrency,8,log,1.8082
+Concurrency,9,shard,1.8060
+Concurrency,10,scheduler,1.7905
+Concurrency,11,connector,1.7813
+Concurrency,12,driver,1.7433
+Network,1,socket,4.3147
+Network,2,http,2.8990
+Network,3,address,2.8767
+Network,4,network,2.7718
+Network,5,port,2.6942
+Network,6,server,2.3119
+Network,7,configuration,2.3089
+Network,8,send,2.0528
+Network,9,localhost,2.0480
+Network,10,ssl,1.9274
+Network,11,group,1.9079
+Network,12,utf,1.7498
+Other,1,random,4.1434
+Other,2,file,2.3649
+Other,3,runtime,2.0666
+Other,4,memory,2.0350
+Other,5,details,1.8998
+Other,6,generator,1.8973
+Other,7,filename,1.7014
+Other,8,runner,1.6549
+Other,9,transaction,1.6532
+Other,10,source,1.6202
+Other,11,streaming,1.5799
+Other,12,private,1.5632
+Test order dependency,1,naming,3.4359
+Test order dependency,2,dir,2.1340
+Test order dependency,3,test,2.0591
+Test order dependency,4,ais,2.0429
+Test order dependency,5,exec,2.0166
+Test order dependency,6,factory,1.9357
+Test order dependency,7,lookup,1.9135
+Test order dependency,8,bench,1.8998
+Test order dependency,9,facade,1.8086
+Test order dependency,10,fs,1.7892
+Test order dependency,11,object,1.7523
+Test order dependency,12,context,1.7462
+Time,1,time,5.1185
+Time,2,date,3.8457
+Time,3,duration,3.1556
+Time,4,timestamp,3.0929
+Time,5,millis,2.6892
+Time,6,nanos,2.6081
+Time,7,nano,2.5269
+Time,8,long,2.2345
+Time,9,instant,2.1165
+Time,10,modification,1.8766
+Time,11,work,1.7624
+Time,12,window,1.6745
+Unordered collections,1,json,3.9795
+Unordered collections,2,field,2.4953
+Unordered collections,3,graph,2.3441
+Unordered collections,4,enum,2.2366
+Unordered collections,5,list,2.0902
+Unordered collections,6,object,2.0157
+Unordered collections,7,map,1.9308
+Unordered collections,8,iterator,1.9236
+Unordered collections,9,string,1.9203
+Unordered collections,10,foo,1.8496
+Unordered collections,11,repair,1.7190
+Unordered collections,12,annotations,1.7009

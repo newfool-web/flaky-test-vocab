@@ -1,0 +1,5 @@
+,implementation-dependent,order-dependent,non-deterministic,non-idempotent-outcome
+implementation-dependent,1461,64,34,3
+order-dependent,76,774,51,8
+non-deterministic,35,51,327,2
+non-idempotent-outcome,13,19,4,158

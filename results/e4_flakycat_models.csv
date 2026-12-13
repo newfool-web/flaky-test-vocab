@@ -1,0 +1,7 @@
+dataset,model,macro_f1,macro_f1_sd,weighted_f1,accuracy,cross_project_macro_f1,cross_project_accuracy
+flakycat,logistic_regression,0.5866,0.0507,0.6279,0.6391,0.4171,0.4567
+flakycat,svm,0.5837,0.0583,0.6244,0.6346,0.3967,0.4390
+flakycat,random_forest,0.5562,0.0607,0.5943,0.6147,0.4178,0.4853
+flakycat,complement_nb,0.5304,0.0478,0.5753,0.5818,0.3413,0.3792
+flakycat,dummy_most_frequent,0.0620,0.0002,0.1203,0.2772,0.0459,0.2019
+flakycat,dummy_stratified,0.1508,0.0420,0.1907,0.1934,0.1334,0.1861

@@ -1,0 +1,7 @@
+model,regime,precision,recall,f1,accuracy,mcc,n,n_flaky,roc_auc
+logistic_regression,within_project_mixed,0.9492,0.9722,0.9605,0.9490,0.8889,2195,1402,0.9885
+logistic_regression,cross_project,0.8012,0.6726,0.7313,0.6843,0.3637,2195,1402,0.7483
+logistic_regression,cross_project_vocab>=3proj,0.7927,0.6626,0.7218,0.6738,0.3430,2195,1402,0.7361
+random_forest,within_project_mixed,0.9427,0.9736,0.9579,0.9453,0.8810,2195,1402,0.9895
+random_forest,cross_project,0.8486,0.6555,0.7396,0.7052,0.4311,2195,1402,0.8034
+random_forest,cross_project_vocab>=3proj,0.8423,0.7011,0.7653,0.7253,0.4516,2195,1402,0.7934

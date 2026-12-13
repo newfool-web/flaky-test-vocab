@@ -1,0 +1,17 @@
+precision,recall,f1,accuracy,mcc,n,n_flaky,roc_auc,recall_implementation-dependent,recall_order-dependent,recall_non-deterministic,recall_non-idempotent-outcome,train,test,model,vocabulary,n_test_projects,flaky_share_in_test
+0.8731,0.2032,0.3297,0.3133,0.0549,3422,2844,0.5281,0.2218,0.2315,0.1188,0.0467,pinto_balanced,idoft,logistic_regression,all words,286,0.8311
+0.0283,0.4322,0.0531,0.6988,0.0412,6043,118,0.5535,,,,,pinto_balanced,flakeflagger,logistic_regression,all words,6,0.0195
+0.8118,0.1016,0.1806,0.2338,-0.0175,3422,2844,0.5110,0.1208,0.0875,0.0580,0.0267,pinto_balanced,idoft,random_forest,all words,286,0.8311
+0.0399,0.2797,0.0698,0.8545,0.0586,6043,118,0.5071,,,,,pinto_balanced,flakeflagger,random_forest,all words,6,0.0195
+0.8478,0.2683,0.4076,0.3518,0.0266,3422,2844,0.5067,0.2888,0.2705,0.2261,0.0600,pinto_balanced,idoft,logistic_regression,>=3 projects,286,0.8311
+0.0260,0.4237,0.0489,0.6783,0.0318,6043,118,0.5551,,,,,pinto_balanced,flakeflagger,logistic_regression,>=3 projects,6,0.0195
+0.8101,0.1635,0.2721,0.2729,-0.0251,3422,2844,0.5131,0.1919,0.1494,0.1130,0.0267,pinto_balanced,idoft,random_forest,>=3 projects,286,0.8311
+0.0258,0.2458,0.0468,0.8044,0.0218,6043,118,0.5070,,,,,pinto_balanced,flakeflagger,random_forest,>=3 projects,6,0.0195
+0.8350,0.3901,0.5318,0.4291,0.0083,3433,2853,0.5052,0.3842,0.4624,0.3371,0.1192,pinto_project_matched,idoft,logistic_regression,all words,287,0.8311
+0.0273,0.6190,0.0523,0.7725,0.0936,12428,126,0.6642,,,,,pinto_project_matched,flakeflagger,logistic_regression,all words,8,0.0101
+0.8619,0.3018,0.4470,0.3796,0.0527,3433,2853,0.5103,0.3033,0.3280,0.3086,0.0861,pinto_project_matched,idoft,random_forest,all words,287,0.8311
+0.0406,0.5079,0.0751,0.8732,0.1158,12428,126,0.6335,,,,,pinto_project_matched,flakeflagger,random_forest,all words,8,0.0101
+0.8398,0.4336,0.5719,0.4605,0.0202,3433,2853,0.5143,0.4141,0.5323,0.3971,0.1457,pinto_project_matched,idoft,logistic_regression,>=3 projects,287,0.8311
+0.0266,0.6349,0.0511,0.7611,0.0930,12428,126,0.6680,,,,,pinto_project_matched,flakeflagger,logistic_regression,>=3 projects,8,0.0101
+0.8584,0.3442,0.4914,0.4078,0.0516,3433,2853,0.5084,0.3411,0.3696,0.3629,0.1126,pinto_project_matched,idoft,random_forest,>=3 projects,287,0.8311
+0.0347,0.5635,0.0653,0.8364,0.1087,12428,126,0.6412,,,,,pinto_project_matched,flakeflagger,random_forest,>=3 projects,8,0.0101

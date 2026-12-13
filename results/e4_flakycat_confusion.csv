@@ -1,0 +1,8 @@
+,Async wait,Test order dependency,Other,Unordered collections,Concurrency,Time,Network
+Async wait,90,5,5,3,9,7,6
+Test order dependency,12,75,3,4,2,0,7
+Other,13,5,18,7,5,1,2
+Unordered collections,3,3,2,43,0,0,0
+Concurrency,19,4,9,0,13,1,2
+Time,9,2,2,1,1,26,1
+Network,11,3,2,2,0,0,13
